@@ -14,7 +14,7 @@ The main objectives of this project are to:
 
 ## Dataset
 
-The dataset contains information about the top 50 tracks on Spotify in 2020. Each row represents a track and includes features such as the artist, album, track name, genre, and various audio features like danceability, energy, key, loudness, and tempo.
+The dataset contains information about the top 50 tracks on Spotify in 2020. Each row represents a track and includes features such as the artist, album, track name, genre, and various audio features like danceability, energy, key, loudness, and tempo. The CSV file was added to the branch for easy viewing.
 
 ## Analysis Questions
 
@@ -31,6 +31,12 @@ The analysis aims to answer the following questions:
 - Which genre is the most popular and how many genres in total are represented in the top 50?
 - Which features are strongly positively correlated, strongly negatively correlated, or not correlated?
 - How do the danceability, loudness, and acousticness scores compare between Pop, Hip-Hop/Rap, Dance/Electronic, and Alternative/Indie genres?
+
+## Observations from the Data
+
+During the data cleaning process, we noticed an outlier in the `duration_ms` column for the track by Travis Scott. This track had a significantly higher duration compared to others. However, upon further investigation, we confirmed that the duration was valid and decided not to change it.
+
+In the correlation analysis, we used specific threshold values to identify strongly positively correlated, strongly negatively correlated, and non-correlated features. These thresholds were chosen based on standard practices in statistical analysis. A correlation above 0.75 or below -0.75 is generally considered strong, while a correlation close to 0 indicates no linear relationship.
 
 ## Jupyter Notebook
 
