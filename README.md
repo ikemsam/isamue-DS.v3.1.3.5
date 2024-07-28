@@ -40,7 +40,7 @@ In the correlation analysis, we used specific threshold values to identify stron
 
 ## Jupyter Notebook
 
-The Jupyter notebook `spotify.ipynb` contains all the code for this analysis. It includes functions for loading the data, cleaning it, and performing the exploratory data analysis. Each function is documented with comments explaining what it does.
+The Jupyter notebook `Spotify.ipynb` contains all the code for this analysis. It includes functions for loading the data, cleaning it, and performing the exploratory data analysis. Each function is documented with comments explaining what it does.
 
 To run the analysis, open the notebook in Jupyter and select `Cell -> Run All` from the menu.
 
